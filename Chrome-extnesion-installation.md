@@ -1,4 +1,5 @@
 Welcome to the UniversalTestAautomation wiki!
+https://developer.chrome.com/extensions/overview#arch
 
 http://www.adambarth.com/experimental/crx/docs/external_extensions.html
 
